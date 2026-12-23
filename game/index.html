@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — sealed-bid delivery duels</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <div class="brand-mark">⚓</div>
+    <div>
+      <h1>BOT<span>ARENA</span></h1>
+      <p>Sealed-bid delivery duels · harbour auction house · est. seed &amp; hash</p>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Screens">
+    <button data-screen="arena" class="tab">1 · Arena</button>
+    <button data-screen="replay" class="tab">2 · Replay</button>
+    <button data-screen="leaderboard" class="tab">3 · Leaderboard</button>
+    <button data-screen="compare" class="tab">4 · Compare</button>
+    <button data-screen="developer" class="tab">5 · Developer</button>
+  </nav>
+</header>
+<main id="screen" aria-live="polite"></main>
+<footer class="rules-strip">
+  <strong>House rules:</strong> 30 orders · size 1–5 · ceiling 8–28 · cost 3/unit · 24 capacity each leg ·
+  lowest valid bid wins · <strong>equal bids → seat 1</strong> · same orders twice, seats swapped · no valid bid → nobody.
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
